@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Landscape Design &amp; Outdoor Living Since 1960 | J.S. Goode Landscaping</title>
+<meta name="description" content="Outdoor kitchens, retaining walls, pavers and landscape lighting in Columbus and South Central Ohio, since 1960. Call (740) 224-8634.">
+<style>
+:root{--stone:#1f2420;--stone2:#2c332d;--copper:#c4773b;--fog:#ecebe6;--ink:#1a1d1a;--mut:#666b63}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;color:var(--ink);background:var(--fog);line-height:1.6;font-size:17px}
+a{color:inherit;text-decoration:none}
+.sans{font-family:"Franklin Gothic Medium","Arial Narrow",Arial,sans-serif}
+.concept{background:#000;color:#bbb;font:13px Arial,sans-serif;text-align:center;padding:7px 12px}.concept b{color:#fff}
+header{background:var(--stone);color:#fff}
+.nav{max-width:1200px;margin:auto;padding:16px 24px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo b{font-size:24px;letter-spacing:1px}
+.logo small{display:block;font:11px Arial,sans-serif;letter-spacing:3px;color:var(--copper)}
+.nav nav{display:flex;gap:28px;font:14px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:#cfd3cb}
+.q{background:var(--copper);color:#fff;font:700 14px Arial,sans-serif;letter-spacing:1px;padding:12px 18px;text-transform:uppercase}
+.hero{background:var(--stone);color:#fff;overflow:hidden}
+.hero .in{max-width:1200px;margin:auto;padding:40px 24px 90px;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;position:relative}
+.yr{font-size:220px;line-height:.8;color:transparent;-webkit-text-stroke:2px var(--copper);letter-spacing:-6px;opacity:.9}
+.hero h1{font-size:50px;line-height:1.1;font-weight:400;margin:18px 0}
+.hero h1 i{color:var(--copper)}
+.hero p{color:#c9cdc5;font-size:18px;max-width:480px}
+.cta{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.cta a{font:700 14px Arial,sans-serif;letter-spacing:1px;text-transform:uppercase;padding:15px 22px}
+.cta .a{background:var(--copper);color:#fff}.cta .b{border:1px solid #6b736a}
+.fact{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #3a423b;margin-top:30px}
+.fact div{padding:18px 0}
+.fact b{display:block;font-size:30px;font-weight:400;color:var(--copper)}
+.fact span{font:12.5px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:#a4aaa0}
+section{padding:90px 24px}.wrap{max-width:1200px;margin:auto}
+.k{font:700 12px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:var(--copper)}
+h2{font-size:42px;font-weight:400;line-height:1.15;margin:10px 0 12px}
+.mut{color:var(--mut);max-width:620px}
+.mason{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;gap:12px;margin-top:40px}
+.mason div{position:relative;color:#fff;display:flex;align-items:flex-end;padding:18px;overflow:hidden}
+.mason div b{position:relative;font-weight:400;font-size:21px}
+.mason div small{display:block;font:12px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#f1d3b8}
+.m1{grid-column:span 2;grid-row:span 2;background:radial-gradient(circle at 70% 30%,#e7a25f 0 8%,transparent 9%),linear-gradient(160deg,#4c3b2c,#1f1712)}
+.m2{background:repeating-linear-gradient(0deg,#7b7466 0 24px,#6a6457 24px 26px),#777}
+.m3{background:repeating-conic-gradient(#8c8172 0 25%,#7d7365 0 50%) 0 0/40px 40px}
+.m4{grid-column:span 2;background:radial-gradient(circle at 20% 60%,#ffd9a0 0 3%,transparent 4%),radial-gradient(circle at 50% 50%,#ffd9a0 0 3%,transparent 4%),radial-gradient(circle at 80% 65%,#ffd9a0 0 3%,transparent 4%),linear-gradient(180deg,#0f1a24,#243325)}
+.mason div:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.55),transparent 60%)}
+.svc{background:#fff}
+.list{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:40px;border-top:1px solid #ddd}
+.list div{padding:26px 22px 26px 0;border-right:1px solid #ddd;margin-right:22px}
+.list div:last-child{border:0}
+.list h4{font-weight:400;font-size:22px;margin-bottom:6px}
+.list p{font:15px/1.55 Arial,sans-serif;color:var(--mut)}
+.story{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.seal{width:260px;height:260px;border-radius:50%;border:2px solid var(--copper);display:grid;place-items:center;text-align:center;margin:auto;position:relative}
+.seal:before{content:"";position:absolute;inset:12px;border-radius:50%;border:1px dashed var(--copper)}
+.seal b{font-size:64px;font-weight:400;line-height:1}.seal span{font:12px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:var(--mut)}
+.quote{background:var(--stone2);color:#fff}
+.qt{display:grid;grid-template-columns:1fr 1fr;gap:50px}
+form{display:grid;gap:10px}
+input,select,textarea{padding:14px;border:1px solid #4a524a;background:#252b26;color:#fff;font:15px Arial,sans-serif}
+input::placeholder,textarea::placeholder{color:#9aa096}
+form button{background:var(--copper);color:#fff;border:0;padding:16px;font:700 15px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;cursor:pointer}
+footer{background:#121512;color:#8d938a;text-align:center;padding:30px 24px;font:13.5px Arial,sans-serif}
+.sticky{display:none}
+@media(max-width:900px){
+ .nav nav{display:none}.hero .in,.story,.qt{grid-template-columns:1fr}.yr{font-size:120px}.hero h1{font-size:36px}
+ .mason{grid-template-columns:1fr 1fr;grid-auto-rows:150px}.list{grid-template-columns:1fr 1fr}.list div{border:0}
+ h2{font-size:31px}section{padding:60px 20px}
+ .sticky{display:block;position:fixed;bottom:0;left:0;right:0;background:var(--copper);color:#fff;text-align:center;padding:16px;font:700 15px Arial,sans-serif;z-index:9}
+ footer{padding-bottom:80px}
+}
+</style>
+</head>
+<body>
+<div class="concept">Homepage concept made for <b>J.S. Goode Landscaping</b> by ALVEXO Digital. Not the live site.</div>
+<header><div class="nav">
+ <a class="logo" href="#"><svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="none" stroke="#c4773b" stroke-width="1.6"/><circle cx="24" cy="24" r="17.5" fill="none" stroke="#c4773b" stroke-width=".8" stroke-dasharray="2 2"/><text x="24" y="28" text-anchor="middle" font-family="Palatino,Georgia,serif" font-size="13" fill="#fff">JSG</text><text x="24" y="37" text-anchor="middle" font-family="Arial" font-size="5" fill="#c4773b" letter-spacing="1">EST 1960</text></svg><span><b>J.S. Goode</b><small>LANDSCAPING · SINCE 1960</small></span></a>
+ <nav><a href="#work">Our work</a><a href="#services">Services</a><a href="#story">Our story</a></nav>
+ <a class="q" href="#quote">Request a quote</a>
+</div></header>
+
+<div class="hero"><div class="in">
+ <div>
+  <div class="k">Columbus &amp; South Central Ohio</div>
+  <h1>Building Ohio's outdoor spaces <i>since 1960.</i></h1>
+  <p>Outdoor kitchens, stone walls, paver patios and lighting, designed and built by a family name trusted for more than 65 years.</p>
+  <div class="cta"><a class="a" href="#quote">Request a quote</a><a class="b" href="tel:+17402248634">Call (740) 224-8634</a></div>
+  <div class="fact"><div><b>65+</b><span>Years in business</span></div><div><b>1</b><span>Team, design to build</span></div><div><b>Free</b><span>Design consultation</span></div></div>
+ </div>
+ <div class="yr" aria-hidden="true">1960</div>
+</div></div>
+
+<section id="work"><div class="wrap">
+ <div class="k">Selected projects</div>
+ <h2>Spaces made for evenings outside</h2>
+ <p class="mut">A look at the kind of work we build. (Your project photos go here.)</p>
+ <div class="mason">
+  <div class="m1"><b><small>Outdoor kitchens</small>Grill, bar &amp; fire feature</b></div>
+  <div class="m2"><b><small>Walls</small>Retaining wall</b></div>
+  <div class="m3"><b><small>Pavers</small>Patio</b></div>
+  <div class="m4"><b><small>Lighting</small>Landscape lighting at night</b></div>
+ </div>
+</div></section>
+
+<section class="svc" id="services"><div class="wrap">
+ <div class="k">What we build</div>
+ <h2>From first sketch to final stone</h2>
+ <div class="list">
+  <div><h4>Outdoor kitchens</h4><p>Grills, counters, bars and fire features built to last Ohio winters.</p></div>
+  <div><h4>Retaining walls</h4><p>Natural stone and block walls that hold the hill and look good doing it.</p></div>
+  <div><h4>Paver patios &amp; walks</h4><p>Patios, paths and driveways laid on a proper base.</p></div>
+  <div><h4>Landscape lighting</h4><p>Low-voltage lighting for paths, trees and the whole yard.</p></div>
+ </div>
+</div></section>
+
+<section id="story"><div class="wrap story">
+ <div class="seal"><div><b>1960</b><span>Established</span></div></div>
+ <div><div class="k">Our story</div><h2>More than 65 years of Ohio yards. One standard.</h2><p class="mut">Since 1960, J.S. Goode has designed and built landscapes across Columbus and South Central Ohio. The tools changed. The way we work, on time, on budget and built to last, did not.</p></div>
+</div></section>
+
+<section class="quote" id="quote"><div class="wrap qt">
+ <div><div class="k">Start your project</div><h2>Tell us what you have in mind.</h2><p style="color:#b9beb5">We'll set up a free design consultation at your home.</p><p style="margin-top:20px;font-size:22px"><a href="tel:+17402248634">(740) 224-8634</a></p></div>
+ <form onsubmit="event.preventDefault();this.innerHTML='<h3 style=&quot;font-weight:400;font-size:28px&quot;>Thank you.</h3><p>Demo form: on the live site this goes straight to your office.</p>'">
+  <input placeholder="Name" required><input placeholder="Phone" type="tel" required><input placeholder="Town">
+  <select><option>Project type</option><option>Outdoor kitchen</option><option>Retaining wall</option><option>Paver patio</option><option>Landscape lighting</option><option>Full landscape design</option></select>
+  <textarea rows="3" placeholder="Tell us about your yard"></textarea>
+  <button>Request my free consultation</button>
+ </form>
+</div></section>
+
+<footer>© 2026 J.S. Goode Landscaping · Since 1960 · <a href="tel:+17402248634">(740) 224-8634</a></footer>
+<a class="sticky" href="tel:+17402248634">Call (740) 224-8634</a>
+</body>
+</html>
